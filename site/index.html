@@ -19,9 +19,15 @@
         core. Everything you see, the mail view included, is an add-on you can disable,
         remove or replace.</p>
       <p class="actions">
-        <a class="button" href="https://github.com/dockpost/dockpost/releases">Download</a>
+        <a class="button" id="download" href="https://github.com/dockpost/dockpost/releases/latest">Download</a>
         <a class="button secondary" href="https://github.com/dockpost/dockpost">Source on GitHub</a>
       </p>
+      <p class="platforms">For
+        <a data-os="windows" href="https://github.com/dockpost/dockpost/releases/latest">Windows</a>,
+        <a data-os="mac" href="https://github.com/dockpost/dockpost/releases/latest">macOS</a> and
+        <a data-os="linux" href="https://github.com/dockpost/dockpost/releases/latest">Linux</a>
+        (also as <a data-os="deb" href="https://github.com/dockpost/dockpost/releases/latest">.deb</a> and
+        <a data-os="rpm" href="https://github.com/dockpost/dockpost/releases/latest">.rpm</a>)</p>
     </div>
     <figure class="window float">
       <img src="img/mail.png" alt="Dockpost's mail view: folders, and an inbox with six messages" width="603" height="500">
@@ -76,6 +82,27 @@
       if (e.isIntersecting) { e.target.classList.add("shown"); seen.unobserve(e.target); }
     }), { threshold: 0.15 });
     document.querySelectorAll(".reveal").forEach((el) => seen.observe(el));
+
+    // Asks GitHub for the newest release only on a click, so a visit alone sends nothing there.
+    const files = { windows: /_x64-setup\.exe$/, mac: /\.dmg$/, linux: /\.AppImage$/, deb: /\.deb$/, rpm: /\.rpm$/ };
+    const names = { windows: "Windows", mac: "macOS", linux: "Linux" };
+    const platform = navigator.userAgentData?.platform || navigator.platform || navigator.userAgent;
+    const os = /Win/i.test(platform) ? "windows" : /Mac/i.test(platform) ? "mac" : /Linux|X11/i.test(platform) ? "linux" : null;
+    const button = document.getElementById("download");
+    if (os && !/Android|iPhone|iPad/i.test(navigator.userAgent)) {
+      button.dataset.os = os;
+      button.textContent = `Download for ${names[os]}`;
+    }
+    document.querySelectorAll("[data-os]").forEach((link) => link.addEventListener("click", async (event) => {
+      event.preventDefault();
+      try {
+        const release = await (await fetch("https://api.github.com/repos/dockpost/dockpost/releases/latest")).json();
+        const asset = release.assets.find((a) => files[link.dataset.os].test(a.name));
+        location.href = asset ? asset.browser_download_url : link.href;
+      } catch {
+        location.href = link.href;
+      }
+    }));
   </script>
 </body>
 </html>

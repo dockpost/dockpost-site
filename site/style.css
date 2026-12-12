@@ -64,6 +64,7 @@ h2 { margin: 0 0 .4rem; font-size: 1.2rem; }
 .tagline { margin-top: .25rem; font-size: 1.35rem; color: var(--muted); }
 
 .actions { display: flex; gap: .75rem; flex-wrap: wrap; margin: 2rem 0 0; }
+.platforms { margin: .75rem 0 0; font-size: .9rem; color: var(--muted); }
 .button {
   padding: .7rem 1.5rem;
   border-radius: .7rem;
