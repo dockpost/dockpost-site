@@ -112,6 +112,7 @@ main { margin-top: 5rem; display: grid; gap: 1.5rem; }
 .card p { margin: 0; color: var(--muted); }
 .feature { display: grid; grid-template-columns: .8fr 1fr; gap: 2.5rem; align-items: center; }
 .feature .window:last-child { margin-top: 1.75rem; }
+.feature.wide { grid-template-columns: 1.4fr .6fr; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
 .grid .card { transition: transform .25s, border-color .25s; }
 .grid .card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
@@ -129,7 +130,7 @@ footer { margin-top: 4rem; font-size: .875rem; color: var(--muted); text-align: 
 
 @media (max-width: 50rem) {
   body { padding-top: 2.5rem; }
-  .hero, .feature { grid-template-columns: 1fr; }
+  .hero, .feature, .feature.wide { grid-template-columns: 1fr; }
   .hero { text-align: center; }
   .actions { justify-content: center; }
 }
