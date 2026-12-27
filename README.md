@@ -1,7 +1,7 @@
 # dockpost-site
 
 The web presence of [Dockpost](https://github.com/dockpost/dockpost), the open-source,
-add-on based mail client: the `dockpost.org` domain, and later its website.
+add-on based mail client: the `dockpost.org` domain and its website.
 
 The app, its add-on SDK and their documentation live in the Dockpost repository; this one
 holds what is served under `dockpost.org`.

@@ -30,24 +30,34 @@
         <a data-os="rpm" href="https://github.com/dockpost/dockpost/releases/latest">.rpm</a>)</p>
     </div>
     <figure class="window float">
-      <img src="img/mail.png" alt="Dockpost's mail view: the search bar, a folder tree, and an inbox with six messages" width="640" height="380">
+      <picture><source srcset="img/mail-dark.png" media="(prefers-color-scheme: dark)"><img src="img/mail.png" alt="Dockpost's mail view: the search bar, a folder tree, an inbox, and an open message with two attachments" width="1160" height="740"></picture>
     </figure>
   </header>
 
   <main>
-    <section class="card feature reveal">
-      <figure class="window"><img src="img/calendar.png" alt="A week in Dockpost's calendar view" width="914" height="1000" loading="lazy"></figure>
+    <section class="card feature wide reveal">
+      <figure class="window"><picture><source srcset="img/compose-dark.png" media="(prefers-color-scheme: dark)"><img src="img/compose.png" alt="Forwarding a message in Dockpost: the original is quoted below and its two attachments come along" width="1160" height="740" loading="lazy"></picture></figure>
       <div>
-        <h2>Mail, calendar and tasks</h2>
-        <p>Read, write, archive and undo; a week view for your calendars; task lists that
-          sync with the server. JMAP servers such as Stalwart and personal Outlook.com
-          accounts come built in.</p>
-        <figure class="window"><img src="img/tasks.png" alt="A task list in Dockpost" width="914" height="250" loading="lazy"></figure>
+        <h2>Everyday mail, without the clutter</h2>
+        <p>Reply, reply to all or forward, with formatting and attachments. Archive, delete
+          or drag a message to a folder, and undo it. Remote images stay blocked until you
+          allow them.</p>
+      </div>
+    </section>
+
+    <section class="card feature reveal">
+      <figure class="window"><picture><source srcset="img/calendar-dark.png" media="(prefers-color-scheme: dark)"><img src="img/calendar.png" alt="A week in Dockpost's calendar view" width="1160" height="740" loading="lazy"></picture></figure>
+      <div>
+        <h2>Calendar and tasks beside your mail</h2>
+        <p>Drag an event to another time or day, and undo it if it slipped. Task lists sync
+          with the server. Both work with JMAP servers such as Stalwart and with personal
+          Outlook.com accounts.</p>
+        <figure class="window"><picture><source srcset="img/tasks-dark.png" media="(prefers-color-scheme: dark)"><img src="img/tasks.png" alt="A task list in Dockpost" width="1160" height="330" loading="lazy"></picture></figure>
       </div>
     </section>
 
     <section class="card feature wide reveal">
-      <figure class="window"><img src="img/search.png" alt="Searching for &quot;review&quot; in Dockpost's top bar finds a message and two events" width="914" height="380" loading="lazy"></figure>
+      <figure class="window"><picture><source srcset="img/search-dark.png" media="(prefers-color-scheme: dark)"><img src="img/search.png" alt="Searching for &quot;review&quot; in Dockpost's top bar finds a message and two events" width="1160" height="420" loading="lazy"></picture></figure>
       <div>
         <h2>One search for everything</h2>
         <p>The search bar at the top looks through mail, events and tasks in every
@@ -61,13 +71,15 @@
         <h2>Add-ons all the way down</h2>
         <p>Views are web pages in a sandbox that reach your data only through the
           permissions they ask for. Providers that talk to other servers are WebAssembly
-          components. Both are signed by their authors.</p>
+          components. Both are signed by their authors, and on the first start you choose the
+          ones you want.</p>
       </section>
       <section class="card reveal">
         <span class="icon" aria-hidden="true">🛠️</span>
         <h2>Build your own</h2>
         <p>The <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/README.md">add-on guide</a>
-          walks through a view and a provider; the SDK and its contracts are frozen at 1.0.</p>
+          walks through a view and a provider. What you build on the 1.0 contracts keeps
+          working as they grow.</p>
       </section>
       <section class="card reveal">
         <span class="icon" aria-hidden="true">🚧</span>
