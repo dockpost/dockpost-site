@@ -143,3 +143,9 @@ footer { margin-top: 4rem; font-size: .875rem; color: var(--muted); text-align: 
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+.text { max-width: 46rem; }
+.text main { display: block; margin-top: 0; }
+.text h1 { font-size: 2.5rem; }
+.text h2 { margin-top: 2.25rem; }
+.text li + li { margin-top: .6rem; }
