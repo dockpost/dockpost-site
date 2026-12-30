@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dockpost: calm mail, nothing more</title>
-  <meta name="description" content="Dockpost is an open-source mail client for Windows, macOS and Linux. A small core, and everything you see is an add-on.">
+  <meta name="description" content="The open-source mail client you can take apart: everything you see, even the mail view, is an add-on you can remove or replace. For Windows, macOS and Linux.">
   <link rel="canonical" href="https://dockpost.org/">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -15,9 +15,9 @@
       <img class="logo" src="logo.svg" alt="" width="88" height="88">
       <h1>Dockpost</h1>
       <p class="tagline">Calm mail. Nothing more.</p>
-      <p>An open-source mail client for Windows, macOS and Linux with a deliberately small
-        core. Everything you see, the mail view included, is an add-on you can disable,
-        remove or replace.</p>
+      <p>The open-source mail client you can take apart. Everything you see, even the mail
+        view, is an add-on you can remove or replace, and each one can do only what you
+        allow.</p>
       <p class="actions">
         <a class="button" id="download" href="https://github.com/dockpost/dockpost/releases/latest">Download</a>
         <a class="button secondary" href="https://github.com/dockpost/dockpost">Source on GitHub</a>
@@ -35,63 +35,57 @@
   </header>
 
   <main>
-    <section class="card feature wide reveal">
-      <figure class="window"><picture><source srcset="img/compose-dark.png" media="(prefers-color-scheme: dark)"><img src="img/compose.png" alt="Forwarding a message in Dockpost: the original is quoted below and its two attachments come along" width="1160" height="740" loading="lazy"></picture></figure>
-      <div>
-        <h2>Everyday mail, without the clutter</h2>
-        <p>Reply, reply to all or forward, with formatting and attachments. Archive, delete
-          or drag a message to a folder, and undo it. Remote images stay blocked until you
-          allow them.</p>
-        <p>It works with almost any mailbox over IMAP and SMTP, such as GMX, WEB.DE, iCloud
-          or Gmail, and with personal Outlook.com accounts and JMAP servers. Some providers
-          want an app password or a setting first.</p>
-      </div>
-    </section>
-
     <section class="card feature reveal">
-      <figure class="window"><picture><source srcset="img/calendar-dark.png" media="(prefers-color-scheme: dark)"><img src="img/calendar.png" alt="A week in Dockpost's calendar view" width="1160" height="740" loading="lazy"></picture></figure>
+      <figure class="window"><picture><source srcset="img/store-dark.png" media="(prefers-color-scheme: dark)"><img src="img/store.png" alt="Dockpost's add-on store: Mail, Calendar, Tasks and the connections to mail servers are listed as installed add-ons, and Mail has a Remove button" width="1160" height="740" loading="lazy"></picture></figure>
       <div>
-        <h2>Calendar and tasks beside your mail</h2>
-        <p>Drag an event to another time or day, and undo it if it slipped. Task lists sync
-          with the server. Both work with JMAP servers such as Stalwart and with personal
-          Outlook.com accounts.</p>
-        <figure class="window"><picture><source srcset="img/tasks-dark.png" media="(prefers-color-scheme: dark)"><img src="img/tasks.png" alt="A task list in Dockpost" width="1160" height="330" loading="lazy"></picture></figure>
+        <h2>Even the mail view is an add&#8209;on</h2>
+        <p>Mail, calendar, tasks and the connection to each server all come from the same
+          store. Remove what you do not need. Replace what you do not like, and your
+          accounts and mail stay where they are.</p>
+        <p>Dockpost's own add-ons get no special treatment: whatever they can do, yours
+          can do too.</p>
       </div>
     </section>
 
-    <section class="card feature wide reveal">
-      <figure class="window"><picture><source srcset="img/search-dark.png" media="(prefers-color-scheme: dark)"><img src="img/search.png" alt="Searching for &quot;review&quot; in Dockpost's top bar finds a message and two events" width="1160" height="420" loading="lazy"></picture></figure>
+    <section class="card feature flip reveal">
+      <figure class="window"><picture><source srcset="img/consent-dark.png" media="(prefers-color-scheme: dark)"><img src="img/consent.png" alt="Installing the add-on Today: Dockpost says that it asks to read your calendars and your tasks, and who signed it" width="1160" height="740" loading="lazy"></picture></figure>
       <div>
-        <h2>One search for everything</h2>
-        <p>The search bar at the top looks through mail, events and tasks in every
-          account at once, and runs commands too. Pick a result and it opens where it lives.</p>
+        <h2>Every add-on has to ask first</h2>
+        <p>Before you install an add-on, you see what it asks for. One that shows your day may
+          read your calendars, but never your mail. An update that wants more has to ask
+          again.</p>
+        <p>What you see on screen runs in a sandbox without internet access, and no add-on
+          ever gets your passwords.</p>
       </div>
     </section>
 
     <div class="grid">
       <section class="card reveal">
-        <span class="icon" aria-hidden="true">🧩</span>
-        <h2>Add-ons all the way down</h2>
-        <p>Views are web pages in a sandbox that reach your data only through the
-          permissions they ask for. Providers that talk to other servers are WebAssembly
-          components. Both are signed by their authors, and on the first start you choose the
-          ones you want.</p>
+        <span class="icon" aria-hidden="true">🔌</span>
+        <h2>Anything can be an account</h2>
+        <p>Connections are add-ons too. If Dockpost does not know a service yet, someone can
+          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/providers.md">add it</a>,
+          and its mail, events or tasks appear next to all the others.</p>
+      </section>
+      <section class="card reveal">
+        <span class="icon" aria-hidden="true">🤝</span>
+        <h2>Add-ons work together</h2>
+        <p>Mail turns a message into an event or a task without knowing the calendar
+          or the task list. Your own add-on can offer actions on a message the same way.</p>
       </section>
       <section class="card reveal">
         <span class="icon" aria-hidden="true">🛠️</span>
         <h2>Build your own</h2>
-        <p>The <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/README.md">add-on guide</a>
-          walks through a view and a provider. What you build on the 1.0 contracts keeps
-          working as they grow.</p>
-      </section>
-      <section class="card reveal">
-        <span class="icon" aria-hidden="true">🚧</span>
-        <h2>Before 1.0</h2>
-        <p>The builds are not code-signed yet, so your system warns before the first start;
-          the <a href="https://github.com/dockpost/dockpost#installing">install notes</a> say
-          what to do.</p>
+        <p>A view is a web page, in any framework. The
+          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/README.md">add-on guide</a>
+          takes you from an empty folder to the store.</p>
       </section>
     </div>
+
+    <p class="note">Works with most mailboxes over IMAP and SMTP, with Outlook.com and with JMAP
+      servers. Dockpost is not at 1.0 yet and its builds are not code-signed, so Windows and macOS
+      warn before the first start: see the
+      <a href="https://github.com/dockpost/dockpost#installing">install notes</a>.</p>
   </main>
 
   <footer>
