@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dockpost: calm mail, nothing more</title>
-  <meta name="description" content="The open-source mail client you can take apart: everything you see, even the mail view, is an add-on you can remove or replace. For Windows, macOS and Linux.">
+  <title>Dockpost: the mail client you can take apart</title>
+  <meta name="description" content="Mail, calendar and tasks are separate add-ons. Keep the ones you want and remove the rest. Free and open source, for Windows, macOS and Linux.">
   <link rel="canonical" href="https://dockpost.org/">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -14,10 +14,9 @@
     <div class="intro">
       <img class="logo" src="logo.svg" alt="" width="88" height="88">
       <h1>Dockpost</h1>
-      <p class="tagline">Calm mail. Nothing more.</p>
-      <p>The open-source mail client you can take apart. Everything you see, even the mail
-        view, is an add-on you can remove or replace, and each one can do only what you
-        allow.</p>
+      <p class="tagline">The mail client you can take apart.</p>
+      <p>Mail, calendar and tasks are separate add-ons. Keep the ones you want and remove the
+        rest. Each one shows what it can access before you install it. Free and open source.</p>
       <p class="actions">
         <a class="button" id="download" href="https://github.com/dockpost/dockpost/releases/latest">Download</a>
         <a class="button secondary" href="https://github.com/dockpost/dockpost">Source on GitHub</a>
@@ -27,7 +26,9 @@
         <a data-os="mac" href="https://github.com/dockpost/dockpost/releases/latest">macOS</a> and
         <a data-os="linux" href="https://github.com/dockpost/dockpost/releases/latest">Linux</a>
         (also as <a data-os="deb" href="https://github.com/dockpost/dockpost/releases/latest">.deb</a> and
-        <a data-os="rpm" href="https://github.com/dockpost/dockpost/releases/latest">.rpm</a>)</p>
+        <a data-os="rpm" href="https://github.com/dockpost/dockpost/releases/latest">.rpm</a>).
+        An early version, not code-signed yet:
+        <a href="https://github.com/dockpost/dockpost#installing">how to install</a></p>
     </div>
     <figure class="window float">
       <picture><source srcset="img/mail-dark.png" media="(prefers-color-scheme: dark)"><img src="img/mail.png" alt="Dockpost's mail view: the search bar, a folder tree, an inbox, and an open message with two attachments" width="1160" height="740"></picture>
@@ -36,56 +37,47 @@
 
   <main>
     <section class="card feature reveal">
-      <figure class="window"><picture><source srcset="img/store-dark.png" media="(prefers-color-scheme: dark)"><img src="img/store.png" alt="Dockpost's add-on store: Mail, Calendar, Tasks and the connections to mail servers are listed as installed add-ons, and Mail has a Remove button" width="1160" height="740" loading="lazy"></picture></figure>
+      <figure class="window crop"><picture><source srcset="img/consent-dark.png" media="(prefers-color-scheme: dark)"><img src="img/consent.png" alt="Installing the add-on Today: Dockpost says that it asks to read your calendars and your tasks, and who signed it" width="755" height="386" loading="lazy"></picture></figure>
       <div>
-        <h2>Even the mail view is an add&#8209;on</h2>
-        <p>Mail, calendar, tasks and the connection to each server all come from the same
-          store. Remove what you do not need. Replace what you do not like, and your
-          accounts and mail stay where they are.</p>
-        <p>Dockpost's own add-ons get no special treatment: whatever they can do, yours
-          can do too.</p>
+        <h2>An add&#8209;on for your calendar can't read your mail</h2>
+        <p>You see what an add-on asks for before you install it, and again if an update
+          wants more.</p>
+        <p>Views run in a sandbox with no internet access of their own. Dockpost does the
+          signing in, so no add-on gets your passwords.</p>
       </div>
     </section>
 
     <section class="card feature flip reveal">
-      <figure class="window"><picture><source srcset="img/consent-dark.png" media="(prefers-color-scheme: dark)"><img src="img/consent.png" alt="Installing the add-on Today: Dockpost says that it asks to read your calendars and your tasks, and who signed it" width="1160" height="740" loading="lazy"></picture></figure>
+      <figure class="window crop"><picture><source srcset="img/addons-dark.png" media="(prefers-color-scheme: dark)"><img src="img/addons.png" alt="The list of add-ons in Dockpost: Mail, Calendar, Tasks, JMAP, Outlook.com, and IMAP and SMTP" width="326" height="399" loading="lazy"></picture></figure>
       <div>
-        <h2>Every add-on has to ask first</h2>
-        <p>Before you install an add-on, you see what it asks for. One that shows your day may
-          read your calendars, but never your mail. An update that wants more has to ask
-          again.</p>
-        <p>What you see on screen runs in a sandbox without internet access, and no add-on
-          ever gets your passwords.</p>
+        <h2>Don't like the mail view? It can be replaced</h2>
+        <p>Dockpost's own mail view is an add-on, built on the same public interface that is
+          open to everyone. Swap it, and your accounts stay set up.</p>
+        <p>The project is young, and so far every add-on in the store comes from Dockpost. The
+          first one from someone else could be yours:
+          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/README.md">write an add-on</a>.</p>
       </div>
     </section>
 
     <div class="grid">
       <section class="card reveal">
-        <span class="icon" aria-hidden="true">🔌</span>
-        <h2>Anything can be an account</h2>
-        <p>Connections are add-ons too. If Dockpost does not know a service yet, someone can
-          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/providers.md">add it</a>,
-          and its mail, events or tasks appear next to all the others.</p>
+        <h2>Which accounts work</h2>
+        <p>Mail works with most providers over IMAP and SMTP; some, such as Gmail and iCloud,
+          need an app password. Calendar and tasks need a personal Outlook.com account or a
+          JMAP server such as Stalwart. Microsoft 365 work accounts are not supported.</p>
       </section>
       <section class="card reveal">
-        <span class="icon" aria-hidden="true">🤝</span>
+        <h2>Connections are add-ons too</h2>
+        <p>If your mail, calendar or task service is missing, it can be
+          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/providers.md">added</a> without changing
+          Dockpost itself, and shows up next to your other accounts.</p>
+      </section>
+      <section class="card reveal">
         <h2>Add-ons work together</h2>
-        <p>Mail turns a message into an event or a task without knowing the calendar
-          or the task list. Your own add-on can offer actions on a message the same way.</p>
-      </section>
-      <section class="card reveal">
-        <span class="icon" aria-hidden="true">🛠️</span>
-        <h2>Build your own</h2>
-        <p>A view is a web page, in any framework. The
-          <a href="https://github.com/dockpost/dockpost/blob/main/docs/addons/README.md">add-on guide</a>
-          takes you from an empty folder to the store.</p>
+        <p>Turn a message into an event or a task. Your own add-on can offer actions on a
+          message the same way.</p>
       </section>
     </div>
-
-    <p class="note">Works with most mailboxes over IMAP and SMTP, with Outlook.com and with JMAP
-      servers. Dockpost is not at 1.0 yet and its builds are not code-signed, so Windows and macOS
-      warn before the first start: see the
-      <a href="https://github.com/dockpost/dockpost#installing">install notes</a>.</p>
   </main>
 
   <footer>
